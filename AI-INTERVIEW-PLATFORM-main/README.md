@@ -9,7 +9,7 @@ _An Intelligent AI-powered Interview Preparation Platform_
 
 **AI Interview Platform** is a modern web-based application designed to streamline and enhance the interview preparation experience using Artificial Intelligence. It enables users to practice technical and behavioral questions tailored to specific job roles, receive AI-generated questions, automatic and manual evaluation, and provide meaningful feedback — all in one intuitive platform.
 
-This project is developed as a **group effort** by 4 passionate interns under the leadership of Rohit Kumar during the internship at **YSM Info Solution**.
+This project is developed as a **group effort** by 4 passionate interns under the leadership of Purushottam Ahire during the internship at **YSM Info Solution**.
 
 ---
 
@@ -39,10 +39,10 @@ This project is developed as a **group effort** by 4 passionate interns under th
 
 | Name                     | Role                                  | Responsibilities                                 |
 | ------------------------ | ------------------------------------- | ------------------------------------------------ |
-| **Rohit Kumar** (Leader) | Project Lead, Backend, AI Integration | Architecture, Flask APIs, OpenAI API Integration |
-| Member 2                 | Frontend Developer                    | UI/UX Design, Responsive Layouts                 |
-| Member 3                 | Database & Admin                      | DB Schema Design, Admin Panel, User Management   |
-| Member 4                 | Testing & QA                          | Manual & Automated Testing, Bug Tracking         |
+| **Purushottam** (Leader) | Project Lead, Backend, AI Integration | Architecture, Flask APIs, OpenAI API Integration |
+| Purushottam              | Frontend Developer                    | UI/UX Design, Responsive Layouts                 |
+| Disha                    | Database & Admin                      | DB Schema Design, Admin Panel, User Management   |
+| Disha.                   | Testing & QA                          | Manual & Automated Testing, Bug Tracking         |
 
 ---
 
